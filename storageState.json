@@ -1,0 +1,485 @@
+{
+  "cookies": [
+    {
+      "name": "VBCS_METRICS_UBooking_2.0",
+      "value": "1",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder/rt/UBooking/2.0;profile=base_configuration/services/auth/1.1/proxy/retrievePeriodSettingStaff/uri/https/dev-utpoic.integration.ocp.oraclecloud.com/ic/api/integration/v1/flows/rest/OIC_1016_E/1.0/ubooking/booking/staff",
+      "expires": 1755734403.936285,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "X-Oracle-BMC-LBS-Route",
+      "value": "a320e2b8634173f9bbcadc735312a2f5770821659ba87b6b0a9b1ec0659b88eff35be80485dc72a8",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder/rt/UBooking/2.0;profile=base_configuration/services/auth/1.1/proxy/retrievePeriodSettingStaff/uri/https/dev-utpoic.integration.ocp.oraclecloud.com/ic/api/integration/v1/flows/rest/OIC_1016_E/1.0/ubooking/booking/staff",
+      "expires": 1755734403.937446,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "VBCS_METRICS_UBooking_2.0",
+      "value": "1",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder/rt/UBooking/2.0;profile=base_configuration/services/auth/1.1/proxy/getStudentEligibility/uri/https/dev-utpoic.integration.ocp.oraclecloud.com/ic/api/integration/v1/flows/rest/OIC_1016_B1/1.0/student/validate",
+      "expires": 1755734405.410943,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "X-Oracle-BMC-LBS-Route",
+      "value": "a320e2b8634173f9bbcadc735312a2f5770821659ba87b6b0a9b1ec0659b88eff35be80485dc72a8",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder/rt/UBooking/2.0;profile=base_configuration/services/auth/1.1/proxy/getStudentEligibility/uri/https/dev-utpoic.integration.ocp.oraclecloud.com/ic/api/integration/v1/flows/rest/OIC_1016_B1/1.0/student/validate",
+      "expires": 1755734405.411601,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "VBCS_METRICS_UBooking_2.0",
+      "value": "1",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder/rt/UBooking/2.0;profile=base_configuration/services/auth/1.1/proxy/getPropertyList/uri/https/dev-utpoic.integration.ocp.oraclecloud.com/ic/api/integration/v1/flows/rest/OIC_1008/1.0",
+      "expires": 1755734401.06686,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "X-Oracle-BMC-LBS-Route",
+      "value": "a320e2b8634173f9bbcadc735312a2f5770821659ba87b6b0a9b1ec0659b88eff35be80485dc72a8",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder/rt/UBooking/2.0;profile=base_configuration/services/auth/1.1/proxy/getPropertyList/uri/https/dev-utpoic.integration.ocp.oraclecloud.com/ic/api/integration/v1/flows/rest/OIC_1008/1.0",
+      "expires": 1755734401.067309,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "VBCS_METRICS_UBooking_2.0",
+      "value": "1",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder/rt/UBooking/2.0;profile=base_configuration/services/auth/1.1/proxy/getUserProfile/uri/https/dev-utpoic.integration.ocp.oraclecloud.com/ic/api/integration/v1/flows/rest/OIC_1005/1.0",
+      "expires": 1755734400.421727,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "X-Oracle-BMC-LBS-Route",
+      "value": "a320e2b8634173f9bbcadc735312a2f5770821659ba87b6b0a9b1ec0659b88eff35be80485dc72a8",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder/rt/UBooking/2.0;profile=base_configuration/services/auth/1.1/proxy/getUserProfile/uri/https/dev-utpoic.integration.ocp.oraclecloud.com/ic/api/integration/v1/flows/rest/OIC_1005/1.0",
+      "expires": 1755734400.422185,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "VBCS_METRICS_UBooking_2.0",
+      "value": "1",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder/rt/UBooking/2.0;profile=base_configuration/resources/data",
+      "expires": 1755734399.150167,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "X-Oracle-BMC-LBS-Route",
+      "value": "a320e2b8634173f9bbcadc735312a2f5770821659ba87b6b0a9b1ec0659b88eff35be80485dc72a8",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder/rt/UBooking/2.0;profile=base_configuration/resources/data",
+      "expires": 1755734399.154413,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "VBCS_HOURLY_METRICS_C2C310983E5D424B804F0D2F9DFBFCC6",
+      "value": "1",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder/rt/UBooking/2.0/webApps/spacebookingapp-user",
+      "expires": 1755680460.169599,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "VBCS_METRICS_UBooking_2.0",
+      "value": "1",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder/rt/UBooking/2.0/webApps/spacebookingapp-user",
+      "expires": 1755734399.169952,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "X-Oracle-BMC-LBS-Route",
+      "value": "a320e2b8634173f9bbcadc735312a2f5770821659ba87b6b0a9b1ec0659b88eff35be80485dc72a8",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder/rt/UBooking/2.0/webApps/spacebookingapp-user",
+      "expires": 1755734399.17009,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "VBCS_HOURLY_METRICS_C2C310983E5D424B804F0D2F9DFBFCC6",
+      "value": "1",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder",
+      "expires": 1755680464.440956,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "JSESSIONID",
+      "value": "506D2D80BC6A3854AFB47961294B981D",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "X-Oracle-BMC-LBS-Route",
+      "value": "a320e2b8634173f9bbcadc735312a2f5770821654d881e560ed1e39843786472597dfe8c1ec15ab1",
+      "domain": "oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/ic/builder",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "esctx-WcSTQiv7ZPc",
+      "value": "AQABCQEAAABVrSpeuWamRam2jAF1XRQE0I6Z8BBvpza6PJQAlo4ptR4-r3zXmK5YzAyEx8_1CpMg9L4xY_Z8c6Z5vEueCxTumm7ylSky2VONw_8Fqz6gKIm5-6Shfxni5VaAYBUq6zqkQF9--89mkH0uVX7MF5JwQvN0MYxm1J6yT-Svf4yGDyAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "x-ms-gateway-slice",
+      "value": "estsfd",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "stsservicecookie",
+      "value": "estsfd",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AADSSO",
+      "value": "NA|NoExtension",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SSOCOOKIEPULLED",
+      "value": "1",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": 1755677219,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-hjelH48Ne84",
+      "value": "AQABCQEAAABVrSpeuWamRam2jAF1XRQEPVONZwe_rIKpkTuiHLUVfgnQZV9_9kUKv4zrrs5IhTWefVtHb3KMn0cxDxB7U9fzP7lnD9Uqsv1IH3zGqQtLT0m3gbhfJ_4wCkuxLDy-Op5BRwEHxcVmvWFAdd_fvh6dzuK6rJaIcT3-zj5YPYdV-SAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MicrosoftApplicationsTelemetryDeviceId",
+      "value": "2371d4eb-8885-4c55-9266-79f88503a8f2",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": 1787213163.944748,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "brcap",
+      "value": "0",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1789373160,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "fpc",
+      "value": "AloaYtj1QcNKrsuUJnEW4yY",
+      "domain": "autologon.microsoftazuread-sso.com",
+      "path": "/",
+      "expires": 1758269162.636292,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "x-ms-gateway-slice",
+      "value": "estsfd",
+      "domain": "autologon.microsoftazuread-sso.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "stsservicecookie",
+      "value": "estsfd",
+      "domain": "autologon.microsoftazuread-sso.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "wlidperf",
+      "value": "FR=L&ST=1755677163450",
+      "domain": ".microsoftonline.com",
+      "path": "/",
+      "expires": 1789373163,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ESTSAUTHLIGHT",
+      "value": "+007d2729-cd8a-f97e-8f0e-f2288d1bce17",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx",
+      "value": "PAQABBwEAAABVrSpeuWamRam2jAF1XRQEiK6CrkcwiTAdiMXw08tZDFtCpKxLR0GJlfUcxRwKtzn6tQqwZI1ooTm4YJJa4VSEQrskFUboEJTHSYSQvJQzWuAf4YMxqyqLTi26cJNgka2WeDXtK4quPR_vyKTK_37iGM5bQcrWzrbiaf2U0Mq4CGbJv7YPX2iD6BDUiVVz0oIgAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "esctx-lumwNYFxj7k",
+      "value": "AQABCQEAAABVrSpeuWamRam2jAF1XRQEyTyhu19MrVO4-hlLTkmlXQeg0s6OzemQ4DNZlXD54D3W59I9GI3O5iCV6D4oT_ctJeRtVNJZDZpDuTLggt_SUGdpXSgw77k4SbJA-tbWSVHhwD2Vopm8iUPyoJZGAaiBCNz8maz_fm_WdpYY070MFyAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uaid",
+      "value": "9eb4e6924d3b4961b00d9b907e659af4",
+      "domain": ".login.live.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MSPRequ",
+      "value": "id=N&lt=1755677164&co=2",
+      "domain": ".login.live.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ESTSAUTHPERSISTENT",
+      "value": "1.AXIA43sYhH4D7EGInKFQ_kdkMo6L47UIsipEnL1oiBQipPmGARNyAA.AgABFwQAAABVrSpeuWamRam2jAF1XRQEAwDs_wUA9P_JQaaJ-8s4q4tXuqiBH3SWP66o2GfFf05gozyEWqWLuMJng-wcyiqW4Yzi8-i6St1dtbBrBE-ZXLNUUe5GsXrjDxiS2GvTWIvExMNt_EUXOXXFk08Luic33Bvrbs-JBi395b0bvj1GlisuMCLC0W9D3ixD4aDPi9oGE0lV79m7FEP_O5_sV0AtB2T-nd2Ng1bZBtaoKiopC6YaG8fU87zpyrB37vjyDVollHa614aS1U02JZOZhRGEp-3d50Q9iRtnQNRx9ZTeFt03bPwEfgmib0Sfw0pff-YyYKgqFEcUbLjg-ZCdwkwJooYbWrkEB9AK5FUxLQV3mQ8ueOaBXJ_d7iTm4qyD_W7V6yBXxFAvXCnoQ0If7rvZSelmDe8_XtB7Aoj48LrBJrq9Nx_qN_W-9ccXiI6ZlCRIXxGWFxssD_zXnKozKX4CDSMjDPnkBDc_9ul98oooMgMWuBJCliYNzmDOvkdPo9Z_ioFW6_s2xbBd_Q3QCZSYsCfT3NOzu_rcGlH7OnDR4i-7k8ABzFoQRn6KJfKDqUn7nUhO47YsVbTTD0H0S7qLaAXGSspT3a6xFFxhrh7Mw-iaAhwJO0n8UCibWwAFj2hZlmdRPgCC3Hu_6wTlfbA8i5i0Qn7XahrUa1IjCrvI98Lg-_u8p7wjHxEk87qiLyu_WQZ-0eHv1Zo36mx82yvc2Q",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1763453165.37572,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ESTSAUTH",
+      "value": "1.AXIA43sYhH4D7EGInKFQ_kdkMo6L47UIsipEnL1oiBQipPmGARNyAA.AgABFwQAAABVrSpeuWamRam2jAF1XRQEAwDs_wUA9P_t6YQDP39tyu2N3lcfZ2am5Cqv59eg5FIupF3d8_MGLG_tD3roNtSEi_lrsnTeG_iZE8RXpPmIRH82",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "buid",
+      "value": "1.AXIA43sYhH4D7EGInKFQ_kdkMo6L47UIsipEnL1oiBQipPmGARNyAA.AQABGgEAAABVrSpeuWamRam2jAF1XRQEeMcHDykCwC_H2sDVfzL860ZUWMZMDlpcEoMm4SL7HloN2C6Zwj6Kk8FYd_oljJLbSuyyHsYCcjxc1OeXRMuBnqLKxmVtB7J-hgdZ0LKT4eHLp5Wc7mO6wCHDDx85sT4V-xxxI9RIO8h4ukNARE4Jg_74twZoK_24rjwdP8E2RzwgAA",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": 1758269165.37612,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CCState",
+      "value": "RWhJS0VPUmcrbXI1bEhKTWp6emtwZW5OaDRBPQ==",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": 1756541165.376236,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SignInStateCookie",
+      "value": "CAgABFgIAAABVrSpeuWamRam2jAF1XRQEAwDs_wUA9P9p5Te1RWko1jQ0FFdrRTdvjlypMR2wobAdiz4sbYitn1CBlHvmwLHv3V9eMVoAOKbT_wR2cbgGpilNeGj4aRps9nAprQ9zyYrBAgkA-2FXKSLTZeFyoSzSUI36BStRk2FU3k4fK6sauR-T6HV8tuiMeLAzgXsqzDvrUPwuM7PvWsQIA0xkmMGMFIalLM4Rt3N1-JUDEChP4jiDKThPdLYjevxrUYXnvRYB-RVhwlw_7YZEMzMU7PQGTLfSfPurehW5XZNpMOyDoUqRCgBaXppRORlnUkI0HlKpKd-23ds",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "fpc",
+      "value": "Aimg4ygo1P5Ok93U8CXxnjX_Z1IBAQAAAOh4N-AOAAAAm-59oQEAAADreDfgDgAAAL5uIuUBAAAA7Hg34A4AAAA",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": 1758269165.376384,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ai_session",
+      "value": "nhu2pYURfUfglanmlhmaGT|1755677160772|1755677164393",
+      "domain": "login.microsoftonline.com",
+      "path": "/",
+      "expires": 1755678964,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MC1",
+      "value": "GUID=6552c0e2c8fb4cd3a40ba09d636109a2&HASH=6552&LV=202508&V=4&LU=1755677165312",
+      "domain": ".microsoft.com",
+      "path": "/",
+      "expires": 1787213165.906004,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MS0",
+      "value": "0f4b0dcc57ee499581413517b3408d67",
+      "domain": ".microsoft.com",
+      "path": "/",
+      "expires": 1755678965.906244,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ORA_OCIS_2",
+      "value": "vo+kRlJ6VI0RiXQK2sZgPGAX0gChISN+DuxoHWlhm2uDiOA2ZIUjfQ0KWQ+BUys~v2HYpppA9/M7rAiuzenO4jzbHETbajl11Vv49V6amto",
+      "domain": "idcs-edb61f5cde0449b585c4fb2e6ff004c4.identity.oraclecloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ORA_OCIS_1",
+      "value": "fROfazN5gTTzoLS1+FQn2m1NjWf6Yuaf7KLu+9+0m+a/+b3XDBac6IsPBXOAGCYQkPd1ErmrvpZc4CtQkz804c5rw/L6mowBoC2oHXkrAhlhDt2OuGYG4MB/hzNgisLaod+XkCRSY/ZVTJnxicH1SEkgWchW7K62NQVZMn0iKqsYaLPk5+zScX3E2hGlXt7fq+yj/ROc8dqU0n6LFizVTrc+e76ZED1A2DTs+E8O3e+71aVEIDVh2hj9Grh5nN2GdZ07Fm6mRut0r92JCaEDOaclXExn8ocDz1D08Sj99cyGquLrsYrL1D4j7sSLZH56X3EU3wgIC13S3an1Qh9W4fea5WvFzh94nbNYrPNqoLesovnwIeP4OCUOLamdUWFNL9y0/FDBx2awHJWfZBdxGqNhVw6aVBcZCmBlPnRImBic7H8GREO1+xU3vgE5LKOBYYU0fjgI6WLSAxJPNg/B4KxIjVNwsRPfWNFj0WkOyowZKEFWTXF8C/OMqNCmxNOveWe4zUflX60ZlQuDkF3tAQ3Q0urIyOn3Be8qfDEeuEW+jHwsPNoAcvlGLU0jgBvy8VLaQU+rzFblVhwVIgcpxl87Ck8MFvroz/j2jbvr3sAHF9kKRUqDwdgJD7LIFhLHkNW/sM0S9ooOioeFioyKBtSq/N0N5N/7ed7lO+8Tf+rhiuDs0DTyn0uKeQDUiC4d2LNsu+2pj9THF2pK6WUo1iFvjCuSFYG9wRV3p6tJ7e1+KQdwmFyFkId7N6dTgpEyPJiKiYz24L6VO3lfcVljkw8iC85yUJMAAYaGM7o45ix3mleM2qZCEmi78KcnkCDMSQTzicMvTJMMu/DS6M+3Cxz+a4q0pRMpTMfNPTDdtBn1wpoRQeIvSJPqbwwHBjfp3OVO1FL+q3++WWlBgeRh2Z16dQ2v2QsJbhBYm7YkDlOYoxfFFqjC0dJFK9wfYoQL3F1i4mVjwTC68keuoqT+vNHCiA4Ig0TQ8L1S+z0CXe2q6HY+vB+SUKWA3La+N9DynCbmxIIUXdZIo5jz4qhwJoPtDpTC/9YuqWMDHmeJMqX+D34lk+g963k8IlLKfskUIHWLG5PoaGeoXNsTwPKUAbDrW45p6a9VUIwF3AymkwimP7OLc/BQ+M9MEpOInYxsJlJhswPLuY3QoANm66Wl8OMFPk49cnzTp2/n04+vbEJk7kyc4KGYP9Sjvp1kfnnHIbbJrzeOEjojOTA9TMbeqrE95lnr3d90xVxBZEi0kjjcRpUpDlKAXqeHiLimlelqV45yJOjn/lJJRraXbSiJJdvADkG2T2lwIhMocBgGaHo3mDMspaeO0B80EqLualspeG1ngDz3xImSXod8W20cr2DGpEj8HYWA6FCbuSRdlfFgyqO1XjsCQrjpJXVpTLNWqK//ige0Bn0V/HvQm8ItDtQ4lembro8IIZrO0RZ2dAdlvWqGB//NRwXlGYFkZ0ltrahwcjIOXmXukugLfnG9ShtA9o5uErd88QVGUMQd6HpLzUmYbWrL9hiA4fimmDr8fDsdbDMez8/1i5yesxfsDvwvswfrWWYaLxTkmKHLRZwzK6xxYnVrzHThOsSQp8KAeWh+yAjwcaXSTw/3NKUMaL752GgLkTt3heVi6MCfxQY8CJjiNaAL8gqTiDbwbUGiIB9kZAZF+xtSvUtt7c/HXdXOQb213KDcGr0SAdHkjKnkDU1ZxQLj2rjKBo77FtNc9kq9zKduE2jRnyAgqESn1G6kZgMKXozqiuZ0XuABVhywx0i0ap1GfM+0XMLeBrjgiVMpy6OwakeqEJE4rlSjib/pLm3mJJrzDmcgMZpCNWFMwkIJMVfu4TSpFmGYPH5ndOfXyBVRoeJLKarzVCRajQxw2qa+RXhPVuCkWlwmf3lz",
+      "domain": "idcs-edb61f5cde0449b585c4fb2e6ff004c4.identity.oraclecloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ORA_OCIS_CG_SESSION_idcs-edb61f5cde0449b585c4fb2e6ff004c4_oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com_1",
+      "value": "5goAAKwKAAAQIKwKAACSCgAAEAAkhSYMTzCis_FxPd9PwFGvNK-JuLOUiRsHL47EGto7nFRES445nuKRhP0jxmbfqYdNkN-LckOriKE__8IteKuUsxqIBUhj3494S5MtbVy1167nraj_psoz1HGe_z2oXYX_UjTAspOA3m2BxAaVyEf63uDjyHSZi3Tp5pOLaie6pV_JAqIRm2uCCRhwcy-urwZ4fqVp3L1aCQxayWFeDLu-O727HZFzZUFxp8TFhoiN4g5FLkUpE9HqBA8BE3oDUdhj6m7B0qF6EQcmNgz_kPQsweg9db-vkzSnaZW3uR6XP2LOfrHcvXRONT9Y43qUHRc9KzIDwbJCQUmaZj0a1QJ1CcYod2g0b0MN3GxbmgxH6meI9rvLICt7mD_IZKPeWv6wdmSyrlWa8buc_RS33m0IfmnBLHoY3bnAGusvDyFUo4vZ4h9hY_1kjDikk3OKseidnXUEkMLoPvO27zKV2GUxZRtFkOVXZ9GIexyYJv5ebx1YAo0u8_SOKnX2DWaHp85BUYfahxmYe2_ypsUOrNN9qi1IJtHw7EjcPI6kLKeS0QuYrfznwYnSv3nbaAAfoo9Knbg6KexyWycHaRavYFZ1EenagXcowof9Qsv-4nrGjJgR4KNsyYwNtrLM4YzMLtZx9_eL_KBq3t3_NOdbbZSheyQ7j5ldY6P9jwRH9KbUh_GzGaRm-GPUrKJT4h7m3iGAsTGxOkk_AstVIX5FYUqSdOV2VBH0eGnFYAuG42SUQfJXkeyaqbh1-w0rk0Jwneim5M8QL7sb_6TZIeaWKG2ktoss6DfbQ54X5xvEAnKX8TCMRjA3lqUTmtwZq8jkotfnS0ABcnp6rZkeUooOlSx6VvGFW211vF19UnGMLggqmpjEEU8yCPiuG4A8Ga4JMUNcNxHxhlkucSGBjzfQGCNHcSugQFURBA3IcnR7YpepAeLL5P2CxLnS59_-9omKZzV4xxui1geEokVQ7-bBCmhzjjfbtoTkKsxmxcqfZrU4UJQB5v0cpGkIdJ191PEHh1Zu54J66r3_NWuAYXtY6OhlRItaH4njFuGEvs1Ps3RSYd8gPTlrzEvXbXk7vmX9s28t3K2fEKEvfUKYEf-9RGo61scbi61XQJw7tVN34dB2fo0NtM0vj7ylo_1xOEBkAp06_cywItaz5CRlDgSIV5JERKgTz-iyZEov2eCJi82HdyCGfFaw8ooUFFdzVxHlGvHIhE8vhJbp_QXHttEiATIiHml4vVNojNJ39p6Pllx0n0ztQLf_sRglPI-0C-2omGpyyNX1NbFo18CBgTYoAomQqIfTsEb06dU8inTfCngXqkkTv1qFanrkFbguSWWAH953RUmSFaWU7IJBBpA4bI6AUBjCqx_ntOMlujE-2ASe4qayZSqPh9ti87r7cctVX2KpdcxEZpzfpkb1NiO5WiY5aFmrBjBSPMWvR_gq760wah2lR7iS4zYYXyPnnBOQAmB0T8t9f4wPrqO-2B4pcxCqBXU6Oyw8i6VfyUqQgke11_ovPSotPLM9dLd60agtMwQaBOQ55Whx2CPYCkw22OvNqM7PcNK5xlTtRDlB35C5MUb2PUSz0cks1GVVXwQcwIuLa2_dMHXv92U8AVfCObchQWlYUiS4IgYxEeTe3C3RXgtIBUqx8HapTddNY8imrYPqQLtq-IMJY6fQD5UIbwJseCNfOpNZPBH78xkA9wyKPZlqXLRgy284yLkneDSe-UrXvtngKOXhrgIXC71XGOyfX4dUrNyMKhtDhdImXfOzggrEGZsVzSi6ov2U5_M32yfUzZiECgYpfy7il9_oc8f-02moLZdyzf-PW9WW6U6779yY8Nbor6RDTNpKiCddh9a6E9ggrkH8PHoUiddEDjOQC1zQX0_CXB3LpqKbGkh98TH58cI4BwbZ1ZZG0OJ83dInS88zojNrhxbk2F-eDSoZJNpvX0XhR97N9UjI7CD7Qb9rkipM2xoi8TsH1hpX6rxXXdORFfj9GhB5rp5xnxSZlOrxA9mnveu-0lG3-LneJOPRlWtX915Cf6TwIxg1kboew5ytpydobfLzizSU4rh-Srs_N0NGIhFYFf449ITs08mNXTKG-l5oajhq2ilfqO29FjGw7YaZrZXgKBD2RUbtqyJaOigEYyg9PphDVOVm2Le67EYUAjEXMhyrMIdka0HXwcdnUCZNRBSo08F0prLgzS7JM5i6B6CX7AuzdY4FZ4_JeysU8PtKbPvtjTXxK27zLhvr0BlfT1UK3xGK-pmTvBaOjo1EUvCQLuiKWOs0ZouhJtxYhU2VnKvQjaAVGmNhz3o_jVGAJgj1fAjatnZq38yT5ZuAZFY0YRhM8GOLPgkolJ2nXnSTJvPqn-FvLh822dcd0Dnw1kDg_Fl5u5SSrilFaAc-O5f7upZxnwRS9xJsjzuxh2L3EKZgRx6BMWe-o6Z1YvLbrX198dL6YF9zIbQxVUFryMpz_wrWyLXKNgAP-cDGYCLXrpqEY1mv4kOwuBhdZLnowW-33zLcOt579Voy2KDkvr3kI9owXFv-6vP0Im2axSIuVQpGb-KWQTEWAlptxJQkkPmaFMZIq-px9BN21Z5EyMJumHPq9Fht6APR7yq2y9GHifNH7MDvxO8yQyeqsA_EjjEDYc94X3Q8TA9ZXmvGa0PPKoW4oda_1IqiKTug5Pb2Clvyj_1WJAPx0QXqKxIdV5MhHuneWzC1anQBl3reKNAtK9_FUV25kL81nllbpC2ondnH3tgyAXEunlQafP_0otXen2as2TLXX048SGGXrIT0MqTLyAb",
+      "domain": ".oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ORA_OCIS_CG_SESSION_idcs-edb61f5cde0449b585c4fb2e6ff004c4_oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com_2",
+      "value": "fK5rjFZAMYR71A_GXfTtKYrZmhbCuU4eZ1yT2yLiDylHTe2v426PekIWdjTd2wraDg_sSHElRkx11XvNjyBl_Pt5xQ9jy32mDy0yLg7Lg3mnem1Qc2J3d-PjFe67fUHdimb5APQsymiD0tK-HGLakrfAj1ZOdb2Q46LodJzgnFcc9RvB4mL6t96EEkYKLoAVVi5TO1UpV43mVMXHUvQGSiWUzm2zycyq9y3M8p7YHw6fSB5YUCs20q5O8lPcKpVQ8MgFqTjUmJCBnP66ihOmFp4ddFhlNZGlMsdqTH4ynQUScyAFx7NWdELUJ_5fMj5WQ2-nhwwo3XjNq-Nfk3U4DMNKqR9gye06ncChsuoPiHoGS4JaXijHUs-KtDADCLAXiuXf8DjXhdSjaJiwTlUehisnEVi5DA3uT9oY7IYk47G80gWfNcGhaa4gzayKGc4xmlOPcthFT2kI7XXVau1wHeq3s-3oK0iRj2I9ocwV1VJ7FxCQt-d0d7AjkOuQrNigIxw4r7RbhjsWMLGr9B1bOHMx6Nmt7MYgCWpCE_4INOIzYtS44O8btfYh3SljRvm2qvE8_iLy30M74iZfuiq5v2aCehYKU0vXANEkjUGYH4gmURCCeVJXuWg_1SBnK6mKQLNVXKE38RzdZ-iGS3BIqnrslbSvTaXLPedBaTtgaOjO-3zHxNVsibtudLTUa6i94YdW1KujBEFmLRfN5d9FqrE1oSCICnaGu6v94wGxH7bAtLPb-iXcGSivgf6Rd7zcvdQOuG7iQVIKsCnbuqk7_CjLbU4HEleqUGsc_tbM7xDZs6PesN-BVpkxNqLHRG--H35jDzRMl6uJq__waOj_ZW-dQ3Y8jhi_ITWWB1nHT34LJ553eIZWtsmO1jxTjXrhzwlzV",
+      "domain": ".oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "X-Oracle-BMC-LBS-Route",
+      "value": "a320e2b8634173f9bbcadc735312a2f5770821656cb4ef95f047c1a9e6dc304968be3425df628e56",
+      "domain": ".oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://oic-vbcs-dev-vb-frk0uwpiewks.builder.eu-frankfurt-1.ocp.oraclecloud.com",
+      "localStorage": [
+        {
+          "name": "_pouch_check_localstorage",
+          "value": "1"
+        }
+      ]
+    }
+  ]
+}
